@@ -13,5 +13,4 @@ At the core of Coalesce is the .net Roslyn compiler. You build EF class models o
 ### Let's see a picture
 
 Here is a block diagram that shows the main components of Coalesce
-
-![](/img/coalescediagram.png)
+![Coalesce Diagram](https://github.com/IntelliTect/Coalesce/raw/master/src/Coalesce.Web/Images/coalescediagram.png)
